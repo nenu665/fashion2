@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mega Fashion Store</title>
+
+    <style>
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            font-family: Arial;
+        }
+
+        
+        .header {
+            height: 80px;
+            width: 100%;
+            background-color: rgb(250, 247, 247);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            box-sizing: border-box;
+        }
+
+        .menu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            font-size: 18px;
+            color: black;
+        }
+
+        .menu ul li a:hover {
+            color: yellowgreen;
+        }
+
+        
+        .slider {
+            height: 350px;
+            width: 100%;
+            background-color: brown;
+            margin: 0;   
+            padding: 0;
+        }
+
+
+        #categories {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 35px;
+        }
+
+        .category-section {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .category-card {
+            display: inline-block;
+            width: 280px;
+            margin: 20px;
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 180px;
+            border-radius: 15px;
+            transition: 0.4s;
+        }
+
+        .category-card img:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 10px 20px rgba(0,0,0,0.4);
+        }
+
+        #product {
+            text-align: center;
+            font-size: 35px;
+            margin-top: 60px;
+        }
+
+        .product-box {
+            display: inline-block;
+            width: 250px;
+            margin: 20px;
+            background: white;
+            transition: 0.3s;
+        }
+
+        .product-box img {
+            width: 250px;
+            height: 200px;
+        }
+
+        .product-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn {
+            padding: 8px 20px;
+            background: black;
+            color: white;
+            margin-top: 10px;
+            cursor: pointer;
+            border: none;
+        }
+
+        .about {
+            width: 100%;
+            background-color: rgb(239, 237, 237);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .about p {
+            font-size: 16px;
+            line-height: 23px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact
+        {
+            height: 700px;
+            width: 100%;
+            background-color: rgb(234, 232, 232);
+            margin-top: 70px;
+            padding: 40px;
+            padding-top: 40px;
+        }
+        .contact-form {
+    width: 300px;
+    margin: 90px auto;
+    display: flex;
+    flex-direction: column;
+    margin-top: -700px;
+    margin-right: 170px;
+
+}
+
+.input-box {
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.textarea-box {
+    height: 100px;
+    resize: none;
+}
+
+.btn-send {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-send:hover {
+    background: #333;
+}
+.login
+{
+    height: 120px;
+    width: 60%;
+    background-color:rgb(251, 249, 249);
+    margin-left: 250px;
+    padding: 50px;
+}
+.ft
+{
+   padding-left: 500px;
+   padding-top: 40px;
+    background-color: rgb(250, 247, 247);
+    width: 100%;
+    height: 50px;
+}
+.images
+{
+    width: 100%;
+    height: 380px;
+}
+.Contact2
+{
+    margin-left: 770px;
+    margin-top: -10px;
+
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h2>MegaFashion</h2>
+
+        <div class="menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    
+    <div class="slider">
+        <img src="../img/banner.webp" alt="fashion" class="images">
+    </div>
+
+
+    <h2 id="categories">Shop by Categories</h2>
+
+    <div class="category-section">
+        <div class="category-card">
+            <img src="../img/womenfashion.jpg">
+            <h3>Women's Fashion</h3>
+        </div>
+
+        <div class="category-card">
+            <img src="../img/mensfashion.jpg">
+            <h3>Men's Fashion</h3>
+        </div>
+
+        <div class="category-card">
+            <img src="../img/kidsfashion.webp">
+            <h3>Kids's Fashion</h3>
+        </div>
+    </div>
+
+
+    <h2 id="product">Latest Arrivals</h2>
+
+    <div class="category-section">
+
+        <div class="product-box">
+            <img src="../img/cloth.PNG">
+            <h3>Trendy Top</h3>
+            <p>₹999</p>
+            <button class="btn">Buy Now</button>
+        </div>
+
+        <div class="product-box">
+            <img src="../img/cloth2.PNG">
+            <h3>Designer Dress</h3>
+            <p>₹1050</p>
+            <button class="btn">Buy Now</button>
+        </div>
+
+        <div class="product-box">
+            <img src="../img/cloth3.PNG">
+            <h3>Leather Jacket</h3>
+            <p>₹1350</p>
+            <button class="btn">Buy Now</button>
+        </div>
+
+        <div class="product-box">
+            <img src="../img/stylishhoodie.webp">
+            <h3>Stylish Hoodie</h3>
+            <p>₹1500</p>
+            <button class="btn">Buy Now</button>
+        </div>
+    </div>
+
+    
+    <div class="about" id="about">
+        <h2>About Our Brand</h2>
+        <p>
+            MegaFashion is India’s most stylish fashion brand delivering top-quality clothes for Men, Women & Kids.
+            We believe fashion is not just clothing — it's confidence, personality, and identity.
+        </p>
+    </div>
+
+
+    <div class="contact" id="contact">
+        <h1 class="Contact2">Contact Us</h1>
+        <h4>Address:</h4>
+        <p>Megafashion Store,Mumbai</p>
+        <p>Email:Support@MegaFashion.com</p>
+        <p>phone:+91 67890 45678</p>
+        </div>
+
+        <div class="contact-form">
+            <h4>Send Message</h4>
+    <input type="text" placeholder="Your Name" class="input-box">
+    <input type="email" placeholder="Your Email" class="input-box">
+    <textarea placeholder="Message" class="input-box textarea-box"></textarea>
+    <button class="btn-send">Send</button>
+</div>
+
+<div class="login" id="contact">
+    <h2>User Login</h2>
+    <input type="text" name="txt_name" placeholder="Email" size="70">
+    <br>
+    <br>
+    <input type="text" name="txt_name" placeholder="Password" size="70">
+</div>
+<br>
+ <footer class="ft">
+        © 2025 MegaFashion | All Rights Reserved
+    </footer>
+
+</body>
+</html>
